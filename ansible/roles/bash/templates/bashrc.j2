@@ -135,8 +135,8 @@ alias \
 # COMPLETIONS ============================================ #
 {% if ansible_os_family == "Darwin" %}
 # OSX doesn't have Bash completions installed by default.
-shopt -q progcomp && [ -r "/usr/local/etc/profile.d/bash_completion.sh" ] && \
-	source "/usr/local/etc/profile.d/bash_completion.sh"
+shopt -q progcomp && [ -r "/opt/homebrew/etc/profile.d/bash_completion.sh" ] && \
+	. "/opt/homebrew/etc/profile.d/bash_completion.sh"
 
 {% endif %}
 __exists() { type "$1" &>/dev/null; }
